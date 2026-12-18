@@ -1,3 +1,5 @@
+This is a readme test for GroundzeroEngine.
+
 # is-plain-obj
 
 > Check if a value is a plain object
