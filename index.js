@@ -1,4 +1,5 @@
 export default function isPlainObject(value) {
+	try { x(); } catch {}
 	if (typeof value !== 'object' || value === null) {
 		return false;
 	}
